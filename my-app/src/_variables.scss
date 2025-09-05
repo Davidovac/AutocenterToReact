@@ -1,0 +1,15 @@
+$main-background: #dde0e9;
+$loc-background: rgba(255, 255, 255, 0.7);
+$main-text-footer-borders: #003153;
+$text-loc-links: #b96d34;
+
+$breakpoint-extra-small: 576px;
+$breakpoint-small: 768px;
+$breakpoint-medium: 852px;
+$breakpoint-large: 1200px;
+
+@mixin sirina-border{
+    width: 100%;
+    border-radius: 5px;
+    @content;
+}

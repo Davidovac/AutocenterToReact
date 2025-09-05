@@ -1,0 +1,58 @@
+@use 'variables' as *;
+@use 'nav';
+@use 'locations';
+@use 'form';
+@use 'cars';
+
+body {
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+footer {
+    background-color: $main-text-footer-borders;
+    padding: 2vh;
+    display: flex;
+    justify-content: space-around;
+    a {
+        color: white;
+        text-decoration: solid;
+    }
+
+}
+
+#poslednji {
+    margin-left: 30%;
+}
+
+@media (max-width: $breakpoint-large) {
+    footer {
+        flex-wrap: wrap;
+    }
+    #poslednji {
+        margin: 2vh;
+        width: 100%;
+        text-align: center;
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: $breakpoint-medium) {
+    footer {
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+
+        a {
+            margin: 0.8vh;
+            font-weight: bold;
+        }
+    }
+    #poslednji {
+        width: fit-content;
+        text-align: center;
+        margin: 0.8vh;
+        margin-bottom: 0;
+    }
+}

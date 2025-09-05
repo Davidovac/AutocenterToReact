@@ -1,0 +1,74 @@
+@use 'variables' as *;
+
+.sellers {
+    background-image: url(https://skolovanje.b-cdn.net/osnove%20veb%20programiranja/2.%20HTML%20layout%2C%20SASS/2.3%20Sass/road_without_car.jpeg);
+    background-size: cover;
+    padding: 12vh;
+    padding-left: 2vw;
+    padding-right: 2vw;
+    h1 {
+        margin: 0;
+        margin-bottom: 2vh;
+        color: $main-text-footer-borders;
+    }
+}
+
+.locations {
+    display: flex;
+    justify-content: space-between;
+    margin: 2vh;
+
+    div {
+        width: 28vh;
+        background-color: $loc-background;
+        border-radius: 10px;
+        padding: 2vh;
+        transition: border 0.5s;
+        border: 1px solid transparent;
+        &:hover {
+            border: 1px solid $main-text-footer-borders;
+        }
+
+        h2 {
+            text-align: center;
+            vertical-align: top;
+            margin: 0;
+            color: $main-text-footer-borders;
+        }
+
+        p {
+            margin-bottom: 0;
+            color: $main-text-footer-borders;
+            font-weight: bolder;
+            span {
+                color: $text-loc-links;
+                display: inline;
+            }
+        }
+    }
+}
+
+@media (max-width: 1290px) {
+    .locations div {
+        width: 13vw;
+    }
+}
+
+@media (max-width: $breakpoint-medium) {
+    .locations {
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+        height: max-content;
+
+        div {
+            width: 65vw;
+            padding: 2vh;
+            margin: 2vh 0;
+        }
+    }
+
+    .sellers {
+        padding: 2vh;
+    }
+}

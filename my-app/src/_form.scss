@@ -1,0 +1,142 @@
+@use 'variables' as *;
+
+form {
+    width: 60vw;
+    padding: 2vh;
+    margin: 2vh;
+    margin-top: 4vh;
+    margin-bottom: 4vh;
+    border: 1px solid $main-text-footer-borders;
+    border-radius: 10px;
+    background-color: $main-background;
+}
+
+#dream-car {
+    display: flex;
+    img {
+        width: auto;
+        height: 50vh;
+        margin: 4vh 0;
+    }
+}
+
+#description {
+    width: 100%;
+    text-align: left;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-content: center;
+    align-items: center;
+
+    h4 {
+        color: $main-text-footer-borders;
+        font-size: 2vh;
+    }
+
+    p {
+        color: $main-text-footer-borders;
+        
+    }
+    div {
+        margin: 2vh 1vh;
+        width: 45%;
+        p {
+            margin: 0.3rem 0;
+        }
+    }
+}
+
+#calculator {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+
+    div {
+        display: inline-block;
+        margin-bottom: 3vh;
+        width: 40%;
+        label {
+            display: inline-block;
+            width: 60%;
+            margin-bottom: 1vh;
+            color: $main-text-footer-borders;
+            font-weight: bold;
+        }
+    }
+}
+
+
+select {
+    @include sirina-border {
+    font-weight: bold;
+    }
+}
+
+#car-color {
+    @include sirina-border {
+        font-weight: bold;
+        height: 20px;
+    }
+}
+
+span {
+    display: inline-block;
+}
+
+#labela-cena {
+    width: 90%;
+}
+
+.radio {
+    accent-color: grey;
+}
+
+#price{
+    accent-color: grey;
+    width: 60%;
+}
+
+#contact {
+    @include sirina-border;
+}
+
+#submit {
+    @include sirina-border;
+    font-weight: bold;
+}
+
+#reset {
+    @include sirina-border;
+    font-weight: bold;
+}
+
+@media(max-width: $breakpoint-large) {
+    form {
+        width: 93%;
+    }
+
+    .dream-car img {
+        width: 70vh;
+    }
+}
+
+@media(max-width: $breakpoint-medium) {
+    form {
+        width: 90%;
+    }
+
+    .dream-car{
+        flex-direction: column-reverse;
+
+        img {
+            width: 100%;
+        }
+        .description {
+            justify-content: unset;
+            h4, p {
+                margin: 1vh;
+            }
+        }
+    }
+}
